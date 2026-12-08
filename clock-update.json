@@ -1,8 +1,8 @@
 {
-  "latestBuild": 16,
-  "latestVersion": "1.0.15",
-  "downloadUrl": "https://github.com/Javiers207/zevriat-updates/releases/download/reloj-1.0.15/ZEVRIAT-Reloj-Setup-1.0.15.exe",
-  "sha256": "1f345342012f3d2dc654e908c11db7f3128dfe99950203b1fa757e05873f6662",
-  "message": "Actualizando ZEVRIAT Reloj a la versión 1.0.15.",
-  "required": false
+  "latestBuild": 17,
+  "latestVersion": "1.0.16",
+  "downloadUrl": "https://github.com/Javiers207/zevriat-updates/releases/download/reloj-1.0.16/ZEVRIAT-Reloj-Setup-1.0.16.exe",
+  "sha256": "9127513f324e5d87a2e66a2605b835aa7eada9ac13330784a40c52ad9911f689",
+  "required": false,
+  "message": "Actualización de ZEVRIAT Reloj 1.0.16 disponible."
 }
